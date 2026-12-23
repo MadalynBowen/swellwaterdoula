@@ -1,2 +1,2 @@
-# stillwaterbirth
+# stillwaterdoula
 Full spectrum evidence based doula care.
