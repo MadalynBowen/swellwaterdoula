@@ -1,0 +1,187 @@
+media:
+  input: images
+  output: /images
+
+
+content:
+  - name: home
+    label: Home Page
+    type: file
+    path: content.json
+    fields:
+      - name: header
+        label: Header
+        type: object
+        fields:
+          - name: site_title
+            label: Site Title
+            type: string
+          - name: tagline
+            label: Tagline
+            type: text
+          - name: logo
+            label: Logo Image
+            type: image
+
+      - name: nav
+        label: Navigation Labels
+        type: object
+        fields:
+          - name: intro_label
+            label: Intro Link Label
+            type: string
+          - name: first_label
+            label: First Section Link Label
+            type: string
+          - name: second_label
+            label: Second Section Link Label
+            type: string
+          - name: cta_label
+            label: Get Started Link Label
+            type: string
+
+      - name: intro
+        label: Introduction Section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Body Text
+            type: text
+          - name: image
+            label: Spotlight Photo
+            type: image
+          - name: button_text
+            label: Button Text
+            type: string
+          - name: button_link
+            label: Button Link
+            type: string
+            description: "Use a section anchor like `#cta`, a page like `generic.html`, or a full `https://` URL. Leave blank to hide."
+
+      - name: first_section
+        label: First Section (Services / Features)
+        type: object
+        fields:
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: items
+            label: Feature Cards
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: description
+                label: Description
+                type: text
+              - name: icon
+                label: Icon Class
+                type: string
+                description: "Font Awesome class, e.g. `fa-heart`, `fa-star`, `fa-gem`, `fa-moon`, `fa-water`."
+          - name: button_text
+            label: Button Text
+            type: string
+          - name: button_link
+            label: Button Link
+            type: string
+
+      - name: second_section
+        label: Second Section (Highlights / Stats)
+        type: object
+        fields:
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: subtitle
+            label: Subtitle
+            type: text
+          - name: stats
+            label: Highlight Boxes
+            type: object
+            list: true
+            fields:
+              - name: number
+                label: Highlight Value
+                type: string
+              - name: label
+                label: Label
+                type: string
+              - name: icon
+                label: Icon Class
+                type: string
+                description: "Font Awesome class, e.g. `fa-heart`, `fa-calendar`, `fa-moon`, `fa-star`."
+          - name: body
+            label: Body Text
+            type: text
+          - name: button_text
+            label: Button Text
+            type: string
+          - name: button_link
+            label: Button Link
+            type: string
+
+      - name: cta
+        label: Call to Action Section
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Description
+            type: text
+          - name: primary_button_text
+            label: Primary Button Text
+            type: string
+          - name: primary_button_link
+            label: Primary Button Link
+            type: string
+          - name: secondary_button_text
+            label: Secondary Button Text
+            type: string
+          - name: secondary_button_link
+            label: Secondary Button Link
+            type: string
+
+      - name: footer
+        label: Footer & Contact Info
+        type: object
+        fields:
+          - name: about_heading
+            label: About Heading
+            type: string
+          - name: about_text
+            label: About Text
+            type: text
+          - name: about_button_text
+            label: About Button Text
+            type: string
+          - name: about_button_link
+            label: About Button Link
+            type: string
+          - name: contact_heading
+            label: Contact Heading
+            type: string
+          - name: address
+            label: Location / Address
+            type: string
+          - name: phone
+            label: Phone
+            type: string
+          - name: email
+            label: Email
+            type: string
+          - name: instagram_url
+            label: Instagram URL
+            type: string
+          - name: facebook_url
+            label: Facebook URL
+            type: string
+          - name: copyright_name
+            label: Business / Copyright Name
+            type: string
